@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu portfólio</title>
+</head>
+
+<body>
+    <header class="container text-center">
+        <img src="img/avatar-perfil.png" alt="avatar da Fernanda" class="rounded-circle" width="150" height="150"
+            srcset="">
+        <p class="lead">Eu sou Samuel_</p>
+        <h1>Eu sou um mero aluno</h1>
+        <p>Sou um estudante qualquer mostrando alguns projetos escolares que eu realizei durante meus dias dentro dessa escola, são poucos, mas são razoaveis.</p>
+        <p>Meus trabalhos</p>
+        <div>
+            <p class="badge bg-secondary">HTML</p>
+            <p class="badge bg-secondary">CSS</p>
+            <p class="badge bg-secondary">JavaScript</p>
+            <p class="badge bg-secondary">Scratch</p>
+        </div>
+    </header>
+    <main class="container mt-5">
+        <h2>Meus projetos</h2>
+        <div class="row">
+            <!-- Projeto 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/projeto-1.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Monalisa, primeiro projeto</h5>
+                        <p class="card-text">Esse projeto é uma pequena demonstração das capacidades do site chamado scratch, nesse projeto, mostrei os codigos para circulos e outras coisas assim.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Projeto 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/projeto-2.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Quente ou frio</h5>
+                        <p class="card-text">nesse projeto, mostrei a capacidade de alguns códigos para mudar o tamanho e formato de circulos e outras coisas assim.</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/projeto-3.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Corrida
+                        </h5>
+                        <p class="card-text">Nesse projeto pequeno, exibe mais um jogo que, na minha opinião, é bem divertido, exibindo um pouco mais das funções como botões no geral.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1 -->
+    <div class="modal" id="modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Monalisa, o começo</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Por ser o primeiro projeto, ele foi o mais simples dentre todos, embora o projeto que se siga seja mais facil de se realizar</p>
+                    <p>A coisa mais complexa que eu encontrei fazendo esse projeto, foram os circulos, eles foram os mais complexos de se lidar.</p>
+                    <p> Sem duvida, esse foi um projeto tedioso de fazer, nada dificil, nada complexo, mas tambem, nada divertido.</p>.</p>
+                    <p>Esse projeto foi uma boa forma de introdução aos outros projetos.</p>
+                    <img src="img/projeto-1.png" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://femascheti.github.io/minhas-leituras/">Ver projeto ao vivo</a>
+                    <a href="https://github.com/femascheti/minhas-leituras">Ver código do projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal 2 -->
+    <div class="modal" id="modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Quente ou frio, a metade</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Nesse projeto, aprendemos a usar circulos e outras coisas de cores, principalmente colocar as cores para funcionar de uma forma boa.
+                    </p>
+                    <p>Eu achei bem desafiador, eu nunca gostei desse tipo de projeto, porém, tudo que eu fiz foi por motivos validos/p>
+                    <p>Esse foi um dos projetos mais simples que eu realizei durante meu ano, ele é muito mais simples que o da Monalisa na minha opinião, além de ser algo muito mais facil de voltar atrás caso algo dê errado.</p>
+                    <p>Em resumo, foi um bom projeto, embora não faria isso mais uma vez, foi extressante e confuso em certas partes.
+                    </p>
+                    <img src="img/projeto-2.png" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://femascheti.github.io/tecnicas-computacionais-refletindo-sobre-ia/">Ver projeto ao
+                        vivo</a>
+                    <a href="https://github.com/femascheti/tecnicas-computacionais-refletindo-sobre-ia">Ver código do
+                        projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal" id="modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Corrida, o final</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Esse projeto é focado em botões no geral, ensinando bastante sobre codigos para botões comuns</p>
+                    <p>O projeto foi bem desafiador no começo, afinal, eu nunca fui o melhor programador do mundo, nunca vou ser provavelmente, porém, eu ainda me esforço quando quero</p>
+                    <p>Eu gostei muito de fazer esse projeto, principalmente a parte de testar, embora tenha sido defintivamente um desafio manter uma sanidade.</p>
+                    <img src="img/projeto-3.png" alt="Projeto 3" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://scratch.mit.edu/projects/951732825/">Ver projeto ao vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="container py-5">
+        <h2>Chama o pai</h2>
+        <div>
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/sansclassico">GitHub</a>
+        </div>
+        <p class="my-5 text-center">© Copyright 2025. Produzido por Samuel Tobias</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
